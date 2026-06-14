@@ -54,21 +54,65 @@ body::before {
 /* CONTAINER */
 
 .site {
+  position: relative;
+
   width: min(900px, 92%);
   margin: 48px auto;
 
-  background: rgba(255,255,255,.7);
-
-  backdrop-filter: blur(6px);
-
-  border: 1px solid rgba(184,146,90,.15);
-
-  border-radius: var(--radius);
-
   padding: 4rem 2rem;
 
+  border-radius: 28px;
+
+  /* pastel card background */
+  background: linear-gradient(
+    135deg,
+    #fffaf5 0%,
+    #f7f1ea 35%,
+    #f3ebe3 100%
+  );
+
+  /* subtle depth */
   box-shadow:
-    0 20px 60px rgba(0,0,0,.06);
+    0 25px 70px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+
+  border: 1px solid rgba(184, 146, 90, 0.18);
+}
+
+/* base corner style */
+.corner {
+  position: absolute;
+  width: 140px;
+  height: auto;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+/* top-left */
+.corner--tl {
+  top: 0;
+  left: 0;
+  transform: scale(-1);
+}
+
+/* top-right */
+.corner--tr {
+  top: 0;
+  right: 0;
+  transform: scaleY(-1);
+}
+
+/* bottom-left */
+.corner--bl {
+  bottom: 0;
+  left: 0;
+  transform: scaleX(-1);
+}
+
+/* bottom-right */
+.corner--br {
+  bottom: 0;
+  right: 0;
 }
 
 /* HERO */
