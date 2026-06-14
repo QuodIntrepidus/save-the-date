@@ -115,6 +115,18 @@ body::before {
   right: 0;
 }
 
+@media (max-width: 768px) {
+  .corner {
+    width: 100px;   /* smaller size for mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  .corner {
+    width: 80px;   /* even smaller for small phones */
+  }
+}
+
 /* HERO */
 
 .hero {
